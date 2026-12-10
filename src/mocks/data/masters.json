@@ -1,0 +1,30 @@
+[
+  {
+    "id": "m-aysel",
+    "fullName": "Aysel Quliyeva",
+    "title": "Baş stilist",
+    "bio": "12 illik təcrübə. Qadın saç kəsimi və boyama üzrə ixtisaslaşıb.",
+    "serviceIds": ["s-haircut-women", "s-coloring", "s-haircut-men"]
+  },
+  {
+    "id": "m-rashad",
+    "fullName": "Rəşad Əliyev",
+    "title": "Barber",
+    "bio": "Klassik və müasir kişi saç kəsimləri.",
+    "serviceIds": ["s-haircut-men"]
+  },
+  {
+    "id": "m-nigar",
+    "fullName": "Nigar Hüseynova",
+    "title": "Manikür ustası",
+    "bio": "Steril alətlər, diqqətli və səliqəli iş.",
+    "serviceIds": ["s-manicure", "s-gel"]
+  },
+  {
+    "id": "m-sevda",
+    "fullName": "Sevda Kərimova",
+    "title": "Kosmetoloq və masajist",
+    "bio": "Üz baxımı və rahatlaşdırıcı masaj üzrə sertifikatlı mütəxəssis.",
+    "serviceIds": ["s-facial", "s-massage"]
+  }
+]

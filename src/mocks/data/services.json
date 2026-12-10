@@ -1,0 +1,58 @@
+[
+  {
+    "id": "s-haircut-women",
+    "categoryId": "c-hair",
+    "name": "Qadın saç kəsimi",
+    "description": "Üz formasına uyğun model seçimi, yuyulma və fen ilə düzümü daxildir.",
+    "durationMinutes": 60,
+    "price": 30
+  },
+  {
+    "id": "s-haircut-men",
+    "categoryId": "c-hair",
+    "name": "Kişi saç kəsimi",
+    "description": "Klassik və ya müasir kəsim, kontur və yuyulma.",
+    "durationMinutes": 30,
+    "price": 15
+  },
+  {
+    "id": "s-coloring",
+    "categoryId": "c-hair",
+    "name": "Saç boyama",
+    "description": "Tək ton boyama, keyfiyyətli boya və qulluq maskası ilə.",
+    "durationMinutes": 120,
+    "price": 80
+  },
+  {
+    "id": "s-manicure",
+    "categoryId": "c-nails",
+    "name": "Klassik manikür",
+    "description": "Dırnaqlara forma verilməsi, kutikula baxımı və əl kremi.",
+    "durationMinutes": 45,
+    "price": 20
+  },
+  {
+    "id": "s-gel",
+    "categoryId": "c-nails",
+    "name": "Gel-lak örtük",
+    "description": "Davamlı gel-lak örtük, 3 həftəyə qədər parlaqlıq.",
+    "durationMinutes": 60,
+    "price": 30
+  },
+  {
+    "id": "s-facial",
+    "categoryId": "c-face",
+    "name": "Təmizləyici üz baxımı",
+    "description": "Dərinin təmizlənməsi, pilinq və nəmləndirici maska.",
+    "durationMinutes": 60,
+    "price": 45
+  },
+  {
+    "id": "s-massage",
+    "categoryId": "c-massage",
+    "name": "Klassik masaj",
+    "description": "Bütün bədən üçün rahatlaşdırıcı klassik masaj.",
+    "durationMinutes": 60,
+    "price": 50
+  }
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "a-1001", "serviceId": "s-haircut-women", "masterId": "m-aysel", "customerId": "u-leyla", "offsetMinutes": -180, "status": "Scheduled" },
+  { "id": "a-1002", "serviceId": "s-haircut-men", "masterId": "m-rashad", "customerId": "u-orxan", "offsetMinutes": -60, "status": "Completed" },
+  { "id": "a-1003", "serviceId": "s-manicure", "masterId": "m-nigar", "customerId": "u-orxan", "offsetMinutes": 90, "status": "Scheduled" },
+  { "id": "a-1004", "serviceId": "s-coloring", "masterId": "m-aysel", "customerId": "u-leyla", "offsetMinutes": 60, "status": "Scheduled" },
+  { "id": "a-1005", "serviceId": "s-massage", "masterId": "m-sevda", "customerId": "u-leyla", "offsetMinutes": 2880, "status": "Scheduled" },
+  { "id": "a-1006", "serviceId": "s-haircut-men", "masterId": "m-rashad", "customerId": "u-leyla", "offsetMinutes": -2880, "status": "Completed" },
+  { "id": "a-1007", "serviceId": "s-facial", "masterId": "m-sevda", "customerId": "u-orxan", "offsetMinutes": 240, "status": "Scheduled" },
+  { "id": "a-1008", "serviceId": "s-gel", "masterId": "m-nigar", "customerId": "u-leyla", "offsetMinutes": -10080, "status": "Cancelled" },
+  { "id": "a-1009", "serviceId": "s-haircut-women", "masterId": "m-aysel", "customerId": "u-orxan", "offsetMinutes": -90, "status": "Scheduled" }
+]

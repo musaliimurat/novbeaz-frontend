@@ -1,0 +1,26 @@
+[
+  {
+    "id": "u-admin",
+    "fullName": "Admin İstifadəçi",
+    "email": "admin@novbeaz.az",
+    "phone": "+994501112233",
+    "role": "Admin",
+    "password": "Admin123!"
+  },
+  {
+    "id": "u-leyla",
+    "fullName": "Leyla Məmmədova",
+    "email": "leyla@example.com",
+    "phone": "+994552223344",
+    "role": "Customer",
+    "password": "Musteri123!"
+  },
+  {
+    "id": "u-orxan",
+    "fullName": "Orxan Səfərov",
+    "email": "orxan@example.com",
+    "phone": "+994703334455",
+    "role": "Customer",
+    "password": "Musteri123!"
+  }
+]

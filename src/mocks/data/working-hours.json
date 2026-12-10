@@ -1,0 +1,38 @@
+{
+  "m-aysel": [
+    { "dayOfWeek": 0, "isWorkingDay": false, "startTime": "10:00", "endTime": "19:00" },
+    { "dayOfWeek": 1, "isWorkingDay": true, "startTime": "10:00", "endTime": "19:00" },
+    { "dayOfWeek": 2, "isWorkingDay": true, "startTime": "10:00", "endTime": "19:00" },
+    { "dayOfWeek": 3, "isWorkingDay": true, "startTime": "10:00", "endTime": "19:00" },
+    { "dayOfWeek": 4, "isWorkingDay": true, "startTime": "10:00", "endTime": "19:00" },
+    { "dayOfWeek": 5, "isWorkingDay": true, "startTime": "10:00", "endTime": "19:00" },
+    { "dayOfWeek": 6, "isWorkingDay": true, "startTime": "10:00", "endTime": "16:00" }
+  ],
+  "m-rashad": [
+    { "dayOfWeek": 0, "isWorkingDay": true, "startTime": "11:00", "endTime": "17:00" },
+    { "dayOfWeek": 1, "isWorkingDay": false, "startTime": "09:00", "endTime": "18:00" },
+    { "dayOfWeek": 2, "isWorkingDay": true, "startTime": "09:00", "endTime": "18:00" },
+    { "dayOfWeek": 3, "isWorkingDay": true, "startTime": "09:00", "endTime": "18:00" },
+    { "dayOfWeek": 4, "isWorkingDay": true, "startTime": "09:00", "endTime": "18:00" },
+    { "dayOfWeek": 5, "isWorkingDay": true, "startTime": "09:00", "endTime": "18:00" },
+    { "dayOfWeek": 6, "isWorkingDay": true, "startTime": "09:00", "endTime": "18:00" }
+  ],
+  "m-nigar": [
+    { "dayOfWeek": 0, "isWorkingDay": false, "startTime": "09:00", "endTime": "17:00" },
+    { "dayOfWeek": 1, "isWorkingDay": true, "startTime": "09:00", "endTime": "17:00" },
+    { "dayOfWeek": 2, "isWorkingDay": true, "startTime": "09:00", "endTime": "17:00" },
+    { "dayOfWeek": 3, "isWorkingDay": true, "startTime": "09:00", "endTime": "17:00" },
+    { "dayOfWeek": 4, "isWorkingDay": true, "startTime": "09:00", "endTime": "17:00" },
+    { "dayOfWeek": 5, "isWorkingDay": true, "startTime": "09:00", "endTime": "17:00" },
+    { "dayOfWeek": 6, "isWorkingDay": false, "startTime": "09:00", "endTime": "17:00" }
+  ],
+  "m-sevda": [
+    { "dayOfWeek": 0, "isWorkingDay": false, "startTime": "11:00", "endTime": "20:00" },
+    { "dayOfWeek": 1, "isWorkingDay": true, "startTime": "11:00", "endTime": "20:00" },
+    { "dayOfWeek": 2, "isWorkingDay": true, "startTime": "11:00", "endTime": "20:00" },
+    { "dayOfWeek": 3, "isWorkingDay": true, "startTime": "11:00", "endTime": "20:00" },
+    { "dayOfWeek": 4, "isWorkingDay": true, "startTime": "11:00", "endTime": "20:00" },
+    { "dayOfWeek": 5, "isWorkingDay": true, "startTime": "11:00", "endTime": "20:00" },
+    { "dayOfWeek": 6, "isWorkingDay": true, "startTime": "11:00", "endTime": "18:00" }
+  ]
+}
