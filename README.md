@@ -16,6 +16,7 @@ sonra backend-i bu frontend-ə uyğun addım-addım yazırıq. Backend olmadan d
 - [Qovluq quruluşu](#qovluq-quruluşu)
 - [Təhlükəsizlik](#təhlükəsizlik)
 - [Testlər](#testlər)
+- [Lisenziya](#lisenziya)
 
 ## Texnologiyalar
 
@@ -169,3 +170,7 @@ server məlumatı isə RTK Query cache-dədir (tag-larla invalidation).
 
 `npm test` — slot alqoritmi (üst-üstə düşməmə), 2 saat ləğv qaydası, Bakı vaxtı çevirmələri, təhlükəsiz yönləndirmə,
 admin kataloq qaydaları (mock backend) və zod sxemləri ilə backend qaydalarının uyğunluğu.
+
+## Lisenziya
+
+[MIT](LICENSE) — kodu sərbəst istifadə edə, dəyişə və paylaşa bilərsiniz; yalnız lisenziya mətnini saxlayın.
