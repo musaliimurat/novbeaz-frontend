@@ -40,7 +40,7 @@ react-hook-form + zod 4 · Vitest.
 Lazımdır: **Node.js 20.19+** (və ya 22.12+) və npm.
 
 ```powershell
-git clone <repo-ünvanı>
+git clone https://github.com/musaliimurat/novbeaz-frontend.git
 cd novbeaz-frontend
 npm install
 Copy-Item env.example .env.local      # macOS/Linux: cp env.example .env.local
